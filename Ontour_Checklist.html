@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ontour Checklist">
+<title>Ontour 2.0 Checklist</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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IEQAAABAiAAAAIAQAQAAACECAAAAQgQAAACECAAAAAgRAAAAECIAAAAgRAAAAECIAAAAgBABAAAAIQIAAABCBAAAAIQIAAAACBEAAAAQIgAAACBEAAAAQIgAAACAEAEAAAAhAgAAAEIEAAAAhAgAAAAIEQAAABAiAAAAIEQAAABAiAAAAIAQAQAAACECAAAAQgQAAACECAAAAAgRAAAAECIAAAAgRAAAAECIAAAAgBABAAAAIQIAAABCBAAAAIQIAAAACBEAAAAQIgAAACBEAAAAQIgAAACAEAEAAAAhAgAAAEIEAAAAhAgAAAAIEQAAABAiAAAAIEQAAABAiAAAAIAQAQAAACECAAAAQgQAAACECAAAAAgRAAAAECIAAAAgRAAAAECIAAAAgBABAAAAIQIAAABCBAAAAIQIAAAACBEAAAAQIgAAACBEAAAAQIgAAACAEAEAAAAhAgAAAEIEAAAAhAgAAAAIEQAAABAiAAAAIEQAAABAiAAAAIAQAQAAACECAAAAQgQAAACECAAAAAgRAAAAECIAAAAgRAAAAECIAAAAgBABAAAAIQIAAABCBAAAAIQIAAAACBEAAAAQIgAAACBEAAAAQIgAAACAEAEAAAAhAgAAAEL+D21CaGeGG93xAAAAAElFTkSuQmCC">
+<link rel="icon" href="data:image/png;base64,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IEQAAABAiAAAAIAQAQAAACECAAAAQgQAAACECAAAAAgRAAAAECIAAAAgRAAAAECIAAAAgBABAAAAIQIAAABCBAAAAIQIAAAACBEAAAAQIgAAACBEAAAAQIgAAACAEAEAAAAhAgAAAEIEAAAAhAgAAAAIEQAAABAiAAAAIEQAAABAiAAAAIAQAQAAACECAAAAQgQAAACECAAAAAgRAAAAECIAAAAgRAAAAECIAAAAgBABAAAAIQIAAABCBAAAAIQIAAAACBEAAAAQIgAAACBEAAAAQIgAAACAEAEAAAAhAgAAAEIEAAAAhAgAAAAIEQAAABAiAAAAIEQAAABAiAAAAIAQAQAAACECAAAAQgQAAACECAAAAAgRAAAAECIAAAAgRAAAAECIAAAAgBABAAAAIQIAAABCBAAAAIQIAAAACBEAAAAQIgAAACBEAAAAQIgAAACAEAEAAAAhAgAAAEIEAAAAhAgAAAAIEQAAABAiAAAAIEQAAABAiAAAAIAQAQAAACECAAAAQgQAAACECAAAAAgRAAAAECIAAAAgRAAAAECIAAAAgBABAAAAIQIAAABCBAAAAIQIAAAACBEAAAAQIgAAACBEAAAAQIgAAACAEAEAAAAhAgAAAEL+D21CaGeGG93xAAAAAElFTkSuQmCC">
+<style>
+  :root {
+    --blue: #1565C0;
+    --blue-dark: #0D47A1;
+    --bg: #F4F6F8;
+    --card: #FFFFFF;
+    --text: #1A1A1A;
+    --muted: #6B7280;
+    --warn-bg: #FFF4E5;
+    --warn-border: #E8A33D;
+    --done: #2E7D32;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding-bottom: 60px;
+  }
+  header {
+    background: linear-gradient(135deg, var(--blue), var(--blue-dark));
+    color: white;
+    padding: max(28px, env(safe-area-inset-top)) 20px 22px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  header h1 {
+    margin: 0 0 4px 0;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+  }
+  header p {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.85;
+  }
+  .tabs {
+    display: flex;
+    gap: 6px;
+    padding: 12px 16px 0 16px;
+    overflow-x: auto;
+    background: var(--blue-dark);
+  }
+  .tab {
+    flex: 0 0 auto;
+    padding: 8px 14px;
+    border-radius: 999px 999px 0 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.7);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+  .tab.active {
+    background: var(--bg);
+    color: var(--blue-dark);
+  }
+  main {
+    padding: 16px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  .section {
+    display: none;
+  }
+  .section.active {
+    display: block;
+  }
+  .card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 4px 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .card h2 {
+    font-size: 14px;
+    color: var(--blue-dark);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 14px 0 6px 0;
+    margin: 0;
+    border-bottom: 1px solid #EEF1F4;
+  }
+  label.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #F0F2F4;
+    font-size: 15px;
+    line-height: 1.4;
+    cursor: pointer;
+  }
+  label.item:last-child { border-bottom: none; }
+  input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    border-radius: 7px;
+    border: 2px solid #C7CCD1;
+    margin-top: 1px;
+    position: relative;
+    background: white;
+  }
+  input[type="checkbox"]:checked {
+    background: var(--done);
+    border-color: var(--done);
+  }
+  input[type="checkbox"]:checked::after {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 2px;
+    width: 6px;
+    height: 12px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+  .item span { transition: color 0.15s, opacity 0.15s; }
+  input[type="checkbox"]:checked + span {
+    color: var(--muted);
+    text-decoration: line-through;
+    opacity: 0.7;
+  }
+  .warn {
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-border);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .warn b { display: block; margin-bottom: 6px; color: #8A5300; }
+  .progress {
+    font-size: 12px;
+    color: var(--muted);
+    text-align: right;
+    margin: -6px 4px 14px 4px;
+  }
+  .reset {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+    background: white;
+    border: 1px solid #E0E3E7;
+    border-radius: 10px;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+  }
+  footer {
+    text-align: center;
+    font-size: 11px;
+    color: var(--muted);
+    padding: 20px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🚐 Ontour 2.0 Checklist</h1>
+  <p>Pleasure-Way Ford Transit 250 &middot; tap to check off</p>
+</header>
+
+<div class="tabs">
+  <button class="tab active" data-tab="depart">Before Leaving</button>
+  <button class="tab" data-tab="arrive">On Arrival</button>
+  <button class="tab" data-tab="safety">Safety Notes</button>
+</div>
+
+<main>
+
+  <!-- DEPARTURE -->
+  <section class="section active" id="depart">
+    <div class="progress" data-progress-for="depart">0 / 0 done</div>
+
+    <div class="card">
+      <h2>Safety &amp; Systems</h2>
+      <label class="item"><input type="checkbox" data-id="d1"><span>LP gas is OFF at the main valve switch</span></label>
+      <label class="item"><input type="checkbox" data-id="d2"><span>Black &amp; gray waste tanks empty, dump valves closed</span></label>
+      <label class="item"><input type="checkbox" data-id="d3"><span>Electrical cords &amp; exterior hoses stored away</span></label>
+      <label class="item"><input type="checkbox" data-id="d4"><span>Furnace control switch on touchscreen is off</span></label>
+      <label class="item"><input type="checkbox" data-id="d5"><span>12-volt battery disconnect switch is ON</span></label>
+    </div>
+
+    <div class="card">
+      <h2>Chassis (Ford Transit)</h2>
+      <label class="item"><input type="checkbox" data-id="d6"><span>Fluid levels OK</span></label>
+      <label class="item"><input type="checkbox" data-id="d7"><span>Tire pressures correct (Front 52 / Rear 75 psi)</span></label>
+      <label class="item"><input type="checkbox" data-id="d8"><span>Exterior lighting functional</span></label>
+    </div>
+
+    <div class="card">
+      <h2>Securing Interior &amp; Exterior</h2>
+      <label class="item"><input type="checkbox" data-id="d9"><span>Cabinet doors &amp; drawers closed/latched</span></label>
+      <label class="item"><input type="checkbox" data-id="d10"><span>Interior items secured in place</span></label>
+      <label class="item"><input type="checkbox" data-id="d11"><span>TV swing-out locked in travel position</span></label>
+      <label class="item"><input type="checkbox" data-id="d12"><span>Roof/vent fans closed &amp; locked</span></label>
+      <label class="item"><input type="checkbox" data-id="d13"><span>Lagun table stored or locked for travel</span></label>
+      <label class="item"><input type="checkbox" data-id="d14"><span>Cab seats forward-facing &amp; locked</span></label>
+      <label class="item"><input type="checkbox" data-id="d15"><span>All exterior compartments closed</span></label>
+      <label class="item"><input type="checkbox" data-id="d16"><span>Awning fully retracted</span></label>
+      <label class="item"><input type="checkbox" data-id="d17"><span>Campsite left clean (if departing a site)</span></label>
+    </div>
+
+    <div class="card">
+      <h2>Before Driving Off</h2>
+      <label class="item"><input type="checkbox" data-id="d18"><span>Refrigerator set to DC mode</span></label>
+      <label class="item"><input type="checkbox" data-id="d19"><span>Everyone seat-belted in a forward-facing seat</span></label>
+      <label class="item"><input type="checkbox" data-id="d20"><span>Power sofa upright if occupied</span></label>
+      <label class="item"><input type="checkbox" data-id="d21"><span>No LP appliances running</span></label>
+    </div>
+
+    <button class="reset" data-reset="depart">Reset this list</button>
+  </section>
+
+  <!-- ARRIVAL -->
+  <section class="section" id="arrive">
+    <div class="progress" data-progress-for="arrive">0 / 0 done</div>
+
+    <div class="card">
+      <h2>Setting Up Camp</h2>
+      <label class="item"><input type="checkbox" data-id="a1"><span>Parked on a level surface (check bubble level in freezer)</span></label>
+      <label class="item"><input type="checkbox" data-id="a2"><span>Roof &amp; exterior vents clear of obstructions</span></label>
+      <label class="item"><input type="checkbox" data-id="a3"><span>Black &amp; gray waste valves closed</span></label>
+      <label class="item"><input type="checkbox" data-id="a4"><span>Power cord connected to coach first, then site power (surge protector if available)</span></label>
+      <label class="item"><input type="checkbox" data-id="a5"><span>Fresh water hose connected (pressure regulator if available)</span></label>
+      <label class="item"><input type="checkbox" data-id="a6"><span>LP gas turned ON</span></label>
+      <label class="item"><input type="checkbox" data-id="a7"><span>Water heater turned ON</span></label>
+      <label class="item"><input type="checkbox" data-id="a8"><span>Park cable connected if available (antenna booster off)</span></label>
+      <label class="item"><input type="checkbox" data-id="a9"><span>Awning extended only if attended/monitored for wind</span></label>
+    </div>
+
+    <button class="reset" data-reset="arrive">Reset this list</button>
+  </section>
+
+  <!-- SAFETY -->
+  <section class="section" id="safety">
+    <div class="warn">
+      <b>🔥 Never use cooking appliances for heat</b>
+      Always vent (overhead fan or window open) when cooking — risk of asphyxiation.
+    </div>
+    <div class="warn">
+      <b>💨 If you smell propane</b>
+      Extinguish flames/smoking &rarr; don't touch electrical switches &rarr; shut gas off at tank valve &rarr; open doors/vents &rarr; leave the area &rarr; have it inspected before using again.
+    </div>
+    <div class="warn">
+      <b>⛽ Propane fill limit</b>
+      Never fill the LP tank past 80% capacity.
+    </div>
+    <div class="warn">
+      <b>🔋 Battery disconnect</b>
+      If parked unused for 48+ hours, turn OFF the 12-volt battery disconnect switch — the LP/CO detector runs continuously and will drain the battery otherwise.
+    </div>
+    <div class="warn">
+      <b>📏 Vehicle height</b>
+      10 feet with A/C — the highest point. Watch low clearances: garages, drive-thrus, low branches.
+    </div>
+    <div class="warn">
+      <b>🧪 Weekly/Monthly tests</b>
+      Smoke detector &amp; LP/CO detector: weekly while traveling, and after storage.<br>
+      GFCI outlet: monthly.
+    </div>
+    <div class="warn">
+      <b>📞 Who to call</b>
+      Chassis/mechanical &rarr; Ford dealer.<br>
+      Appliances (fridge, microwave, A/C, water heater, furnace, awning, TV) &rarr; manufacturer's own warranty support.<br>
+      Coach systems (Pleasure-Way installed) &rarr; authorized Pleasure-Way dealer, 1-800-364-0189.
+    </div>
+  </section>
+
+</main>
+
+<footer>Based on the Pleasure-Way Ontour 2.0 Owner's Manual</footer>
+
+<script>
+  // Tab switching
+  document.querySelectorAll('.tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      tab.classList.add('active');
+      document.getElementById(tab.dataset.tab).classList.add('active');
+    });
+  });
+
+  // Checkbox persistence via localStorage
+  const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+  checkboxes.forEach(cb => {
+    const key = 'ontour_' + cb.dataset.id;
+    const saved = localStorage.getItem(key);
+    if (saved === 'true') cb.checked = true;
+    cb.addEventListener('change', () => {
+      localStorage.setItem(key, cb.checked);
+      updateProgress();
+    });
+  });
+
+  function updateProgress() {
+    ['depart', 'arrive'].forEach(sectionId => {
+      const section = document.getElementById(sectionId);
+      const boxes = section.querySelectorAll('input[type="checkbox"]');
+      const checked = section.querySelectorAll('input[type="checkbox"]:checked');
+      const el = document.querySelector('[data-progress-for="' + sectionId + '"]');
+      if (el) el.textContent = checked.length + ' / ' + boxes.length + ' done';
+    });
+  }
+
+  document.querySelectorAll('[data-reset]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const sectionId = btn.dataset.reset;
+      const section = document.getElementById(sectionId);
+      section.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+        cb.checked = false;
+        localStorage.setItem('ontour_' + cb.dataset.id, 'false');
+      });
+      updateProgress();
+    });
+  });
+
+  updateProgress();
+</script>
+
+</body>
+</html>
